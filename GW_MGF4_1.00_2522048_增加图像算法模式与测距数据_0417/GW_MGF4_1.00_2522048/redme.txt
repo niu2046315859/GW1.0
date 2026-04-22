@@ -1,0 +1,9 @@
+//调试记录
+//更改HXTAL_VALUE 频率在gd32f4xx.h中
+//DMA串口发送已经调通  注意定义发送数组时要用uint8_t
+//调DMA串口发送时，一定要注意清除标志位 dma_flag_clear(DMA0,DMA_CH6,DMA_INTF_FTFIF);
+//调DMA串口接收时一定要用IDLEF空闲中断配合使用。 
+//串口DMA配置发送时，要失能，防止误发数据。
+//串口DMA接收数据调通
+//串口DMA要配合DMA中断使用,在中断里面清楚发送完成标志位。
+
